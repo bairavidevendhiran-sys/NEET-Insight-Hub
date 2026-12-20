@@ -60,7 +60,7 @@ Through this project, I gained practical experience in:
 
 **Bairavi D.**
 
-AI&DS Student | Aspiring Data Analyst
+AI&DS Student 
 
 ---
 
