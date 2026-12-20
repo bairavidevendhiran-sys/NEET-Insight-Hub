@@ -44,7 +44,7 @@ The dashboard covers NEET statistics from 2023 to 2026, including year-wise and 
 
 <!-- Add your dashboard image below -->
 
-![NEET Insight Hub Dashboard](NEET_Dashboard.png)
+![NEET Insight Hub Dashboard](NEET%20Insight%20Hub%20.png)
 
 ## 💡 Learning Outcomes
 
